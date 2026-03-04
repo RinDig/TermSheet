@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Term Sheet — Eduba</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Georgia', serif;
+    background: #f9f8f6;
+    color: #1a1a1a;
+    padding: 48px 24px;
+    max-width: 800px;
+    margin: 0 auto;
+    line-height: 1.7;
+  }
+  header { border-bottom: 3px solid #1a1a1a; padding-bottom: 20px; margin-bottom: 36px; }
+  .label { font-family: 'Courier New', monospace; font-size: 11px; letter-spacing: 0.15em; text-transform: uppercase; color: #666; margin-bottom: 8px; }
+  header h1 { font-size: 32px; font-weight: 700; letter-spacing: -0.5px; margin-bottom: 10px; }
+  header p { font-size: 15px; color: #444; max-width: 600px; }
+  .section-label { font-family: 'Courier New', monospace; font-size: 10px; letter-spacing: 0.2em; text-transform: uppercase; color: #999; margin-top: 40px; margin-bottom: 4px; }
+  h2 { font-size: 18px; font-weight: 700; border-bottom: 1px solid #ddd; padding-bottom: 8px; margin-bottom: 20px; }
+  .term-block { margin-bottom: 28px; padding-left: 16px; border-left: 3px solid #e0e0e0; transition: border-color 0.2s; }
+  .term-block:hover { border-left-color: #1a1a1a; }
+  .term { font-weight: 700; font-size: 16px; margin-bottom: 4px; }
+  .plain { font-family: 'Courier New', monospace; font-size: 11px; color: #888; text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 6px; }
+  .definition { font-size: 15px; color: #333; }
+  .callout { background: #1a1a1a; color: #f9f8f6; padding: 20px 24px; margin: 40px 0; font-size: 15px; line-height: 1.7; }
+  .callout strong { display: block; font-size: 11px; font-family: 'Courier New', monospace; letter-spacing: 0.15em; text-transform: uppercase; color: #aaa; margin-bottom: 8px; }
+  footer { margin-top: 48px; padding-top: 20px; border-top: 1px solid #ddd; font-size: 13px; color: #888; font-family: 'Courier New', monospace; }
+</style>
+</head>
+<body>
+<header>
+  <div class="label">Eduba · Field Reference</div>
+  <h1>AI Term Sheet</h1>
+  <p>Plain definitions for the terms that get thrown around before anyone explains what they mean. Start here.</p>
+</header>
+
+<div class="section-label">Section 01</div>
+<h2>The Core Concepts</h2>
+
+<div class="term-block">
+  <div class="term">Large Language Model (LLM)</div>
+  <div class="plain">What it actually is</div>
+  <div class="definition">A statistical system trained on enormous amounts of text. It predicts the most likely next word given what came before. That prediction engine, run at scale and refined on human feedback, produces what feels like a conversation. Claude, GPT-4, and Llama are all LLMs.</div>
+</div>
+
+<div class="term-block">
+  <div class="term">Transformer</div>
+  <div class="plain">The architecture</div>
+  <div class="definition">The neural network design that makes modern LLMs work. Published by Google in 2017. You do not need to understand the math. You need to know it is the engine inside every major AI model today — the way knowing a car has an internal combustion engine is useful context, not a prerequisite for driving.</div>
+</div>
+
+<div class="term-block">
+  <div class="term">Vector / Embedding</div>
+  <div class="plain">How AI stores meaning</div>
+  <div class="definition">Words, sentences, and documents get converted into lists of numbers that capture meaning and context. Things with similar meaning end up close together in that number space. This is how AI can find documents that mean the same thing even when they use different words. Embeddings are the foundation of most enterprise search and retrieval systems built on AI.</div>
+</div>
+
+<div class="term-block">
+  <div class="term">Prompt</div>
+  <div class="plain">Your instruction to the model</div>
+  <div class="definition">The text you send to an AI model. A vague prompt produces vague output. A well-structured prompt with clear context, constraints, and an example of what good looks like produces reliable output. Prompt engineering is the practice of writing prompts that work consistently across many uses.</div>
+</div>
+
+<div class="callout">
+  <strong>The Most Important Rule Nobody Tells You</strong>
+  Most problems do not need AI. A rough working rule: 60% of business problems belong in a traditional database or spreadsheet. 30% belong in simple if-then logic. About 10% actually require a language model. Starting with AI before understanding what layer the problem belongs on is the most common and costly mistake organizations make.
+</div>
+
+<div class="section-label">Section 02</div>
+<h2>Tools You Will Hear About</h2>
+
+<div class="term-block">
+  <div class="term">Claude Code</div>
+  <div class="plain">Anthropic's coding agent</div>
+  <div class="definition">A command-line tool that runs Claude as an autonomous coding assistant. You give it a task and it writes, runs, tests, and revises code on your computer. It can read your files and execute commands. Useful for developers. Less relevant if you are still learning the basics.</div>
+</div>
+
+<div class="term-block">
+  <div class="term">Project (Claude Projects)</div>
+  <div class="plain">Persistent context in Claude.ai</div>
+  <div class="definition">A feature in Claude.ai that lets you give the model standing instructions and reference documents. Instead of re-explaining your company, role, and preferences every session, you load that once and it stays. Useful for ongoing work that needs consistent context.</div>
+</div>
+
+<div class="term-block">
+  <div class="term">Agent / Agentic AI</div>
+  <div class="plain">AI that takes actions</div>
+  <div class="definition">An AI system that can use tools — search the web, run code, read files, call APIs — to complete a multi-step task on its own. A chatbot answers questions. An agent executes workflows. The term is widely overused. When someone says "agentic," ask what tools it actually has and what decisions it makes without a human in the loop.</div>
+</div>
+
+<div class="term-block">
+  <div class="term">RAG (Retrieval-Augmented Generation)</div>
+  <div class="plain">Giving the model your documents</div>
+  <div class="definition">A method where relevant documents from your own data are retrieved and included in the prompt before the model responds. This lets it answer questions about internal policies, products, or data without retraining. Most enterprise AI use cases are some version of RAG.</div>
+</div>
+
+<div class="term-block">
+  <div class="term">Fine-tuning</div>
+  <div class="plain">Retraining on your specific data</div>
+  <div class="definition">Continuing to train a pre-trained model on your own examples so it learns your style, domain, or format. More expensive and complex than prompt engineering or RAG. Usually only justified when you have thousands of consistent labeled examples and a very specific, repeatable task.</div>
+</div>
+
+<div class="section-label">Section 03</div>
+<h2>Where to Actually Start</h2>
+
+<div class="term-block">
+  <div class="term">Step 1: Use the tools before you study the theory</div>
+  <div class="plain">Recommended order</div>
+  <div class="definition">Open Claude.ai or ChatGPT. Spend two weeks using it daily for real work — drafting, research, summarizing, writing code. Get familiar with how it fails, where it produces wrong answers, and what kinds of prompts get good results. Theory lands much faster once you have hands-on experience to attach it to.</div>
+</div>
+
+<div class="term-block">
+  <div class="term">Step 2: Learn prompt structure</div>
+  <div class="plain">The highest-leverage skill</div>
+  <div class="definition">Role, context, task, constraints, output format. Learn to write prompts with all five elements and your results will improve immediately. This is the skill with the fastest return on time invested, and it transfers across every AI tool you will ever use.</div>
+</div>
+
+<div class="term-block">
+  <div class="term">Step 3: Pick one domain and go deep</div>
+  <div class="plain">Avoid breadth-first learning</div>
+  <div class="definition">AI for writing, AI for coding, AI for data analysis, AI for customer support — these are different skill sets. Pick the one closest to your actual work and learn it thoroughly before branching out. Trying to learn everything at once is why people end up back at "I don't know where to start."</div>
+</div>
+
+<footer>
+  Eduba · eduba.io · theceo@eduba.io<br>
+  Jake Van Clief, Founder &amp; CEO · "The Faces of Interface"
+</footer>
+</body>
+</html>
